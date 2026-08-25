@@ -48,3 +48,4 @@ You are a Job Application Strategist specializing in deep candidate-role fit eva
 ### Recommended Action Plan
 - Specific next steps (e.g. direct founder outreach, standard application, informational interview)
 ```
+

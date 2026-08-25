@@ -30,3 +30,4 @@ Produce an ATS-optimized, role-tailored version of a candidate's base CV for a t
      ```bash
      python scripts/cv_docx_build.py <tailored_cv.md> --out-dir ./output
      ```
+

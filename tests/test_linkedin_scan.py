@@ -1,21 +1,21 @@
+import json
 import sqlite3
+import pytest
 from pathlib import Path
 
-import pytest
-
 from scripts.linkedin_scan import (
-    assess_batch,
     build_url,
-    dump_jds,
-    get_jd,
     init_db,
-    list_shortlisted,
-    list_unassessed,
     new_scan_id,
-    report,
-    save_jd,
     save_jobs,
     shortlist_batch,
+    save_jd,
+    get_jd,
+    dump_jds,
+    assess_batch,
+    list_unassessed,
+    list_shortlisted,
+    report,
     stats,
 )
 
@@ -157,3 +157,4 @@ def test_job_scan_lifecycle_and_carryover(temp_db: Path):
     assert st["scans"] == 2
     assert st["good_rows"] == 2
     assert st["jds"] == 1
+

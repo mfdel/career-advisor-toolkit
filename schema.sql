@@ -32,3 +32,4 @@ CREATE TABLE IF NOT EXISTS job_descriptions (
 );
 
 CREATE INDEX IF NOT EXISTS idx_jds_url ON job_descriptions(job_url);
+

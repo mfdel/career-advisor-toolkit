@@ -1,7 +1,8 @@
+from pathlib import Path
 from scripts.ats_optimizer import (
+    extract_keywords_from_text,
     check_ats_formatting,
     evaluate_ats_fit,
-    extract_keywords_from_text,
     generate_markdown_report,
 )
 
@@ -93,3 +94,4 @@ def test_evaluate_ats_fit():
     md = generate_markdown_report(report, jd_analysis)
     assert "# ATS Resume & Job Match Analysis" in md
     assert "Keyword Coverage Breakdown" in md
+

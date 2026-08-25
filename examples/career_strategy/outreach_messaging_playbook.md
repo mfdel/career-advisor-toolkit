@@ -89,3 +89,4 @@ A systematic collection of high-converting outreach formulas, connection strateg
 | 2026-08-25 | Sarah Jenkins | Sentry AI | CTO | LinkedIn InMail | Sent | 2026-09-01 | Referenced recent Ray architecture post |
 | 2026-08-20 | David Chen | Beacon Tech | Head of ML | Warm Intro | Call Held | 2026-09-10 | Great discussion on feature stores; follow up after Q3 release |
 ```
+

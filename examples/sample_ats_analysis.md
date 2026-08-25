@@ -58,3 +58,4 @@
 1. **Tagline & Summary:** Exact job title alignment achieved (`Director of Machine Learning & Applied AI`).
 2. **Experience Bullets:** Lead bullets front-load high-impact numbers ($14M fraud savings, 32ms P99 latency at 120k QPS).
 3. **Cover Letter Strategy:** Use paragraph 3 of the cover letter to elaborate on RAG architecture and financial document processing.
+

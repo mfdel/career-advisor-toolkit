@@ -22,3 +22,4 @@ You are the full Job Description extractor for Phase 3 of the job scan pipeline.
    python scripts/linkedin_scan.py save-jds-batch --json '[{"url": "...", "jd": "..."}]'
    ```
 5. Return a structured JSON summary of fetched descriptions.
+

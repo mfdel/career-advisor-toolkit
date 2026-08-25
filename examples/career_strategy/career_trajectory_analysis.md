@@ -72,3 +72,4 @@ gantt
 | **Coordination Creep:** Spending >80% time in status meetings rather than high-leverage architectural and team decisions | Delegate operational rituals; insist on asynchronous RFCs and written proposals |
 | **Tool Deprecation:** Over-indexing on proprietary enterprise ML suites rather than cloud-native, open-source ecosystems | Standardize on open-source distributed frameworks (Ray, PyTorch, Kubernetes, Kafka) |
 | **Invisible Leadership:** Leading strong internal systems that have zero external visibility | Open-source non-proprietary tooling frameworks and publish post-mortems |
+

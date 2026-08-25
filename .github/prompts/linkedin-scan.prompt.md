@@ -51,3 +51,4 @@ Orchestrate a complete 4-phase LinkedIn job scan, persisting listings to SQLite,
    ```bash
    python scripts/linkedin_scan.py report --scan-id $SID
    ```
+

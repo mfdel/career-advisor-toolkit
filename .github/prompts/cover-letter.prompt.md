@@ -29,3 +29,4 @@ Create a persuasive, authentic, and metric-grounded cover letter tailored to a s
 4. **Paragraph 4: Confident Closing (2 sentences)**
    - Reiterate enthusiasm for the specific mandate.
    - Propose a clear, low-friction next step (e.g. conversation on system architecture or team roadmap).
+

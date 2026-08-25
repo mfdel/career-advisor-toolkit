@@ -42,3 +42,4 @@ We are looking for a business-first engineering leader who has operated at the i
 - Experience integrating Large Language Models (LLMs) or retrieval-augmented generation (RAG) into production financial workflows.
 - Background in quantitative finance, fintech scale-ups, or regulated SaaS environments.
 - M.S. or Ph.D. in Computer Science, Machine Learning, Electrical Engineering, or related quantitative field.
+

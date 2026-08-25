@@ -53,3 +53,4 @@ Your expertise spans:
 - Public proof-of-work quality across channels (GitHub, technical writing, speaking)
 - Differentiator narrative formulation
 ```
+

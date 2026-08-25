@@ -24,3 +24,4 @@ You are the lightweight listings harvester for Phase 1 of the job scan pipeline.
    python scripts/linkedin_scan.py save-jobs --scan-id <scan_id> --window <window> --json '<listings_json>'
    ```
 5. Return a compact summary object to the caller containing total counts and newly inserted rows.
+

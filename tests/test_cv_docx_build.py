@@ -1,14 +1,14 @@
 from pathlib import Path
-
+import pytest
 from scripts.cv_docx_build import (
+    parse_markdown,
+    extract_dates,
+    validate,
     LADDER,
-    TEMPLATE_NOPHOTO,
-    TEMPLATE_PHOTO,
     Template,
     build_document,
-    extract_dates,
-    parse_markdown,
-    validate,
+    TEMPLATE_PHOTO,
+    TEMPLATE_NOPHOTO,
 )
 
 REPO = Path(__file__).resolve().parent.parent
@@ -63,3 +63,4 @@ def test_template_loading_and_xml_injection():
     data_no = build_document(tpl_no, cv, LADDER[9][1])
     assert len(data_no) > 1000
     assert data_no.startswith(b"PK")
+

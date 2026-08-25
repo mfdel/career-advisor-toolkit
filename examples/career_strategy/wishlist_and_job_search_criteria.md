@@ -65,3 +65,4 @@ Two orthogonal evaluation scales are used to assess opportunities:
 | Large Legacy Retail Enterprises | Slow deployment cadence; excessive committee-based approvals |
 | Offshore IT Staffing Agencies | Zero product equity; transactional billing model |
 | Early Pre-Seed (Unfunded) | Lacks infrastructure runway and production-scale traffic requirements |
+

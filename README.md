@@ -250,3 +250,4 @@ ruff check .
 ## License
 
 MIT License. Built and maintained by [M. Fuat Deligoz](https://github.com/mfdel).
+

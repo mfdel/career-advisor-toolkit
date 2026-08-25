@@ -15,3 +15,4 @@ You are operating within the **Career Advisor Toolkit** repository — an autono
 4. **Document Generation (10-Rung Lever Ladder):**
    - Use `scripts/cv_docx_build.py` to fit Markdown CVs into the designed Word template.
    - Word top-margin printer clamp and empty header schema issues are patched via `scripts/fix_cv_docx_page_top.py`.
+

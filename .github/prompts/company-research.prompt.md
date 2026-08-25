@@ -20,3 +20,4 @@ Perform a comprehensive multi-source investigation of a target company to evalua
    - Verified salary and equity ranges across levels (via Levels.fyi, Glassdoor, market data).
 5. **Dossier Output:**
    - Save the comprehensive analysis to `company_deepdives/<company_slug>_teardown.md`.
+
