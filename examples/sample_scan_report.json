@@ -1,0 +1,52 @@
+{
+  "scan_id": "20260825-103000",
+  "counts": {
+    "total": 120,
+    "carried": 45,
+    "shortlisted": 18,
+    "good": 6,
+    "bad": 12
+  },
+  "good_matches": [
+    {
+      "company": "Sentry Financial AI",
+      "title": "Director of Machine Learning & Applied AI",
+      "location": "San Francisco, CA (Hybrid)",
+      "job_url": "https://www.linkedin.com/jobs/view/3948201928",
+      "fit_reason": "High-velocity fintech scale-up; mandate aligns directly with real-time inference, Ray/Kubernetes stack, and 8+ engineer leadership track record.",
+      "carried_over": 0
+    },
+    {
+      "company": "Beacon Robotics",
+      "title": "Staff ML Platform Engineer",
+      "location": "San Francisco, CA",
+      "job_url": "https://www.linkedin.com/jobs/view/3948201929",
+      "fit_reason": "Excellent match on distributed feature stores, Triton inference server, and sub-50ms latency constraints.",
+      "carried_over": 0
+    },
+    {
+      "company": "Vector Quant Technologies",
+      "title": "Lead Machine Learning Engineer - Decision Systems",
+      "location": "New York, NY (Remote)",
+      "job_url": "https://www.linkedin.com/jobs/view/3948201930",
+      "fit_reason": "High compensation tier ($260k+); strong alignment on high-throughput streaming architectures and predictive risk models.",
+      "carried_over": 1
+    }
+  ],
+  "rejected": [
+    {
+      "company": "Legacy Retail Corp",
+      "title": "Data Science Manager - Marketing",
+      "job_url": "https://www.linkedin.com/jobs/view/3948201931",
+      "fit_reason": "Low engineering autonomy; role is primarily BI dashboarding and agency reporting rather than core production ML systems.",
+      "carried_over": 0
+    },
+    {
+      "company": "Staffing Global Agency",
+      "title": "Senior AI Architect",
+      "job_url": "https://www.linkedin.com/jobs/view/3948201932",
+      "fit_reason": "Staff augmentation consultancy; lacks product ownership and long-term architectural mandate.",
+      "carried_over": 0
+    }
+  ]
+}
